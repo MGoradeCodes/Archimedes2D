@@ -1,0 +1,34 @@
+PSEUDO Structure
+
+Struct:
+    height(Curr), targetHeight, velocity
+
+
+displacement = TargetHeight - currHeight (Difference between the heights)
+velocity += accel;
+y += velocity;
+acceleration = (k*d) - (damp*vel);
+where k is the stiffness, of the waves
+
+
+Wave Propogation
+
+DeltaLeft[], DeltaRight[]
+if i > 0 (valid prev pairs)
+SPREAD * DeltaHeight i.e ( i - (i-1))
+
+SPREAD = 0.025;
+DAMP = 0.025;
+
+
+Same for right but
+if i < Columns.length()
+--> SPERAD * DELTAHEIGHT;
+
+Addition of the detla into velocity, and 
+
+
+
+
+
+
