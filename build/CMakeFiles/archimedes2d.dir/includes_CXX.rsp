@@ -1,1 +1,0 @@
--IC:/A_Manthan/C++/Physics2D/include -I"C:/A_Manthan/C++/Physics2D/build/_deps/raylib-src/src" -I"C:/A_Manthan/C++/Physics2D/build/_deps/raylib-src/src/external/glfw/include" -isystem "C:/A_Manthan/C++/Physics2D/build/_deps/raygui-src/src"
